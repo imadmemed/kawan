@@ -1,83 +1,65 @@
 <div align="center">
 
-# kawan
+<img src="assets/banner.svg" width="100%" alt="kawan — Desenvolvedor Full Stack">
 
-**Desenvolvedor Full Stack**
-
-Desenvolvimento de software · APIs · Bancos de dados
+[Sobre](#sobre-mim) · [Tecnologias](#tecnologias) · [Atuação](#áreas-de-atuação) · [Projetos](#projetos)
 
 </div>
 
----
-
 ## Sobre mim
 
-Atuo no desenvolvimento Full Stack, com foco na construção de aplicações web, integração entre sistemas e desenvolvimento de software. Busco soluções organizadas, eficientes e seguras, valorizando a qualidade do código e a evolução contínua.
+Sou desenvolvedor Full Stack, atuando na criação de aplicações web, softwares, APIs e bancos de dados. Meu foco é conectar a experiência de quem utiliza um sistema à engenharia que sustenta seu funcionamento, com atenção à organização, à segurança e ao desempenho.
 
-## Linguagens de programação
+## Tecnologias
 
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="40" height="40" alt="Python" title="Python" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript" title="JavaScript" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="40" height="40" alt="C++" title="C++" />
-</p>
+### Linguagens principais
 
-Python · JavaScript · C++
+| Linguagem | Aplicação |
+| :--- | :--- |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="40" height="40" alt="Python" title="Python"> **Python** | Automação, serviços e desenvolvimento de aplicações. |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript" title="JavaScript"> **JavaScript** | Desenvolvimento de aplicações web e lógica de sistemas. |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/cplusplus/cplusplus-original.svg" width="40" height="40" alt="C++" title="C++"> **C++** | Desenvolvimento de software e soluções orientadas a desempenho. |
+
+### Ecossistema complementar
+
+Referências técnicas para desenvolvimento Full Stack, sem atribuir domínio profissional não confirmado.
+
+| Categoria | Tecnologias de referência |
+| :--- | :--- |
+| Interfaces web | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" width="40" height="40" alt="HTML5" title="HTML5"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" width="40" height="40" alt="CSS3" title="CSS3"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" width="40" height="40" alt="TypeScript" title="TypeScript"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" width="40" height="40" alt="React" title="React"> <br> HTML5 · CSS3 · TypeScript · React |
+| Serviços e APIs | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg" width="40" height="40" alt="Node.js" title="Node.js"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/fastapi/fastapi-original.svg" width="40" height="40" alt="FastAPI" title="FastAPI"> <br> Node.js · FastAPI |
+| Persistência de dados | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" width="40" height="40" alt="PostgreSQL" title="PostgreSQL"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mysql/mysql-original.svg" width="40" height="40" alt="MySQL" title="MySQL"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mongodb/mongodb-original.svg" width="40" height="40" alt="MongoDB" title="MongoDB"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/redis/redis-original.svg" width="40" height="40" alt="Redis" title="Redis"> <br> PostgreSQL · MySQL · MongoDB · Redis |
+| Ambiente de desenvolvimento | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" width="40" height="40" alt="Git" title="Git"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" width="40" height="40" alt="Docker" title="Docker"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linux/linux-original.svg" width="40" height="40" alt="Linux" title="Linux"> <br> Git · Docker · Linux |
 
 ## Áreas de atuação
 
-| Área | Desenvolvimento |
+| Especialidade | Escopo |
 | :--- | :--- |
-| Front-end | Interfaces web e experiência de navegação |
-| Back-end | Lógica de negócio e serviços |
-| APIs | Integração e comunicação entre sistemas |
-| Bancos de dados | Modelagem, consultas e organização de dados |
-| Software | Desenvolvimento e manutenção de aplicações |
+| **Front-end** | Interfaces responsivas, usabilidade e integração com serviços. |
+| **Back-end** | Lógica de negócio, autenticação e processamento de dados. |
+| **APIs** | Comunicação entre sistemas, contratos de integração e tratamento de erros. |
+| **Bancos de dados** | Modelagem, consultas, persistência e integridade das informações. |
+| **Software** | Desenvolvimento, manutenção e evolução de aplicações. |
 
-## Ecossistema de desenvolvimento
+## Visão de engenharia
 
-Tecnologias de referência para projetos Full Stack, apresentadas como possibilidades de aprofundamento, não como certificações ou domínio comprovado.
+- **Arquitetura:** responsabilidades bem definidas e componentes organizados.
+- **Desempenho:** atenção ao tempo de resposta e ao uso de recursos.
+- **Segurança:** proteção de credenciais e minimização de dados expostos.
+- **Qualidade:** código legível, documentação e validação das funcionalidades.
 
-**Web**
+## Projetos
 
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="36" alt="HTML5" title="HTML5" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="36" alt="CSS3" title="CSS3" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="36" alt="TypeScript" title="TypeScript" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="36" alt="React" title="React" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="36" alt="Node.js" title="Node.js" />
-</p>
+Este repositório apresenta minha identidade profissional e minhas áreas de atuação. Os trabalhos públicos ficam disponíveis no catálogo de repositórios.
 
-HTML5 · CSS3 · TypeScript · React · Node.js
-
-**Dados e APIs**
-
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="36" alt="PostgreSQL" title="PostgreSQL" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="36" alt="MySQL" title="MySQL" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" width="36" alt="MongoDB" title="MongoDB" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" width="36" alt="Redis" title="Redis" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="36" alt="FastAPI" title="FastAPI" />
-</p>
-
-PostgreSQL · MySQL · MongoDB · Redis · FastAPI
-
-**Ferramentas**
-
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="36" alt="Git" title="Git" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="36" alt="Docker" title="Docker" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="36" alt="Linux" title="Linux" />
-</p>
-
-Git · Docker · Linux
+[Consultar projetos públicos](https://github.com/imadmemed?tab=repositories) · [Diretrizes de segurança](SECURITY.md)
 
 ---
 
 <div align="center">
 
-[Projetos e repositórios](https://github.com/imadmemed?tab=repositories)
+**kawan** · Desenvolvimento Full Stack
 
-*Qualidade de código, desempenho e evolução contínua.*
+*Tecnologia com propósito, organização e evolução contínua.*
 
 </div>
