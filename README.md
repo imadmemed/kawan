@@ -8,7 +8,7 @@
 
 ## Sobre mim
 
-Sou desenvolvedor Full Stack, atuando na criação de aplicações web com Next.js, softwares, APIs e bancos de dados. Meu foco é conectar a experiência de quem utiliza um sistema à engenharia que sustenta seu funcionamento, com atenção à organização, à segurança e ao desempenho.
+Sou desenvolvedor Full Stack, atuando na criação de aplicações web com Next.js, softwares, APIs, bancos de dados e soluções com inteligência artificial. Meu foco é conectar a experiência de quem utiliza um sistema à engenharia que sustenta seu funcionamento, com atenção à organização, à segurança e ao desempenho.
 
 ## Tecnologias
 
@@ -46,12 +46,18 @@ Referências técnicas para desenvolvimento Full Stack, sem atribuir domínio pr
 | **APIs** | Comunicação entre sistemas, contratos de integração e tratamento de erros. |
 | **Bancos de dados** | Modelagem, consultas, persistência e integridade das informações. |
 | **Software** | Desenvolvimento, manutenção e evolução de aplicações. |
+| **Inteligência artificial** | Integração de modelos de IA, automação de processos e desenvolvimento de soluções inteligentes. |
+| **Pesquisa em fontes abertas (OSINT)** | Pesquisa e análise de informações públicas, com respeito à privacidade e à proteção de dados. |
+
+## Segurança da informação
+
+Interesse técnico em segurança de aplicações, APIs e bancos de dados, análise de ameaças digitais e estudo de redes de dispositivos comprometidos (botnets). A atuação profissional em segurança pressupõe autorização expressa, escopo definido e respeito à privacidade.
 
 ## Visão de engenharia
 
 - **Arquitetura:** responsabilidades bem definidas e componentes organizados.
 - **Desempenho:** atenção ao tempo de resposta e ao uso de recursos.
-- **Segurança:** proteção de credenciais e minimização de dados expostos.
+- **Segurança:** proteção de credenciais, controle de acesso e minimização de dados expostos.
 - **Qualidade:** código legível, documentação e validação das funcionalidades.
 
 ## Projetos
