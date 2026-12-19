@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="350" viewBox="0 0 1120 350" role="img" aria-labelledby="title desc">
+<title id="title">kawan — Desenvolvedor Full Stack</title><desc id="desc">Identidade visual escura com diagrama de interfaces, APIs e dados.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1017"/><stop offset="1" stop-color="#08090c"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#263345" stroke-width="0.7" opacity=".45"/></pattern></defs>
+<rect x="1" y="1" width="1118" height="348" rx="20" fill="url(#bg)" stroke="#303947" stroke-width="2"/>
+<rect x="650" y="2" width="468" height="346" rx="18" fill="url(#grid)"/>
+<path d="M56 53H105" stroke="#70a9f0" stroke-width="3" stroke-linecap="round"/>
+<g font-family="Arial, Helvetica, sans-serif"><text x="56" y="86" fill="#98a7b9" font-size="16" letter-spacing="3">DESENVOLVIMENTO DE SOFTWARE</text>
+<text x="51" y="178" fill="#f1f5f9" font-size="94" font-weight="700" letter-spacing="-5">kawan.</text>
+<text x="56" y="223" fill="#a9c9f5" font-size="29" font-weight="600">Desenvolvedor Full Stack</text>
+<text x="56" y="267" fill="#b5bfcc" font-size="21">Aplicações web · APIs · Dados · Software</text>
+<text x="56" y="310" fill="#8392a6" font-size="15" letter-spacing="1">QUALIDADE • DESEMPENHO • SEGURANÇA</text>
+<g fill="#101925" stroke="#3b526e" stroke-width="1.5"><rect x="820" y="48" width="222" height="66" rx="12"/><rect x="690" y="144" width="222" height="66" rx="12"/><rect x="820" y="240" width="222" height="66" rx="12"/></g>
+<g stroke="#638bc0" stroke-width="2" fill="none"><path d="M931 114V129H801V144"/><path d="M801 210V225H931V240"/></g>
+<g fill="#a9c9f5" font-size="18" font-weight="600"><text x="844" y="88">01 / Interfaces</text><text x="714" y="184">02 / APIs</text><text x="844" y="280">03 / Dados</text></g>
+</g></svg>
