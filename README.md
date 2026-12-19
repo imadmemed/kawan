@@ -8,7 +8,7 @@
 
 ## Sobre mim
 
-Sou desenvolvedor Full Stack, atuando na criação de aplicações web, softwares, APIs e bancos de dados. Meu foco é conectar a experiência de quem utiliza um sistema à engenharia que sustenta seu funcionamento, com atenção à organização, à segurança e ao desempenho.
+Sou desenvolvedor Full Stack, atuando na criação de aplicações web com Next.js, softwares, APIs e bancos de dados. Meu foco é conectar a experiência de quem utiliza um sistema à engenharia que sustenta seu funcionamento, com atenção à organização, à segurança e ao desempenho.
 
 ## Tecnologias
 
@@ -19,6 +19,12 @@ Sou desenvolvedor Full Stack, atuando na criação de aplicações web, software
 | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="40" height="40" alt="Python" title="Python"> **Python** | Automação, serviços e desenvolvimento de aplicações. |
 | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript" title="JavaScript"> **JavaScript** | Desenvolvimento de aplicações web e lógica de sistemas. |
 | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/cplusplus/cplusplus-original.svg" width="40" height="40" alt="C++" title="C++"> **C++** | Desenvolvimento de software e soluções orientadas a desempenho. |
+
+### Framework principal
+
+| Framework | Aplicação |
+| :--- | :--- |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nextjs/nextjs-original.svg" width="40" height="40" alt="Next.js" title="Next.js"> **Next.js** | Desenvolvimento Full Stack de aplicações web, renderização, roteamento e integração de APIs. |
 
 ### Ecossistema complementar
 
